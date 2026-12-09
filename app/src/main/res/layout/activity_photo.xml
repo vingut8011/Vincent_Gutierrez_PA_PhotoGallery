@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#142B42"
+    android:padding="16dp"
+    tools:context=".PhotoActivity">
+
+    <TextView
+        android:id="@+id/txtPhotoName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bald Eagle"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp" />
+
+    <ImageView
+        android:id="@+id/imgLargePhoto"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scaleType="fitCenter"
+        android:src="@drawable/img_eagle"
+        android:contentDescription="Enlarged animal photo" />
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="16dp"
+        android:text="Back to Gallery"
+        android:textSize="18sp"
+        android:textColor="#142B42"
+        android:backgroundTint="#FFFFFF" />
+
+</LinearLayout>
